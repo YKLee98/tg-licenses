@@ -1,0 +1,32 @@
+{
+  "licenses": [
+    {
+      "code": "P2YS-YPI4-IQQM",
+      "label": "마이사님",
+      "expires_at": "2026-07-11",
+      "revoked": false,
+      "created_at": "2026-06-11"
+    },
+    {
+      "code": "UW9B-SU65-K4IX",
+      "label": "아",
+      "expires_at": "",
+      "revoked": false,
+      "created_at": "2026-06-11"
+    },
+    {
+      "code": "WT6U-9IUL-C8YK",
+      "label": "성팀장",
+      "expires_at": "",
+      "revoked": false,
+      "created_at": "2026-06-11"
+    },
+    {
+      "code": "LGCG-TX1X-JPPN",
+      "label": "곽프로",
+      "expires_at": "",
+      "revoked": false,
+      "created_at": "2026-06-11"
+    }
+  ]
+}
