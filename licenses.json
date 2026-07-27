@@ -27,6 +27,13 @@
       "expires_at": "",
       "revoked": false,
       "created_at": "2026-06-11"
+    },
+    {
+      "code": "8QTT-7JBA-KKEC",
+      "label": "무한",
+      "expires_at": "",
+      "revoked": false,
+      "created_at": "2026-07-28"
     }
   ]
 }
